@@ -1,0 +1,418 @@
+[
+  {
+    "name": "ok_1",
+    "slices": [
+      {
+        "partition_key": "P1",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_2",
+    "slices": [
+      {
+        "partition_key": "P2",
+        "legacy_rows": 200,
+        "gold_rows": 200,
+        "legacy_sum": 1000,
+        "gold_sum": 1000
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_3",
+    "slices": [
+      {
+        "partition_key": "P3",
+        "legacy_rows": 300,
+        "gold_rows": 300,
+        "legacy_sum": 1500,
+        "gold_sum": 1500
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_4",
+    "slices": [
+      {
+        "partition_key": "P4",
+        "legacy_rows": 400,
+        "gold_rows": 400,
+        "legacy_sum": 2000,
+        "gold_sum": 2000
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_5",
+    "slices": [
+      {
+        "partition_key": "P5",
+        "legacy_rows": 500,
+        "gold_rows": 500,
+        "legacy_sum": 2500,
+        "gold_sum": 2500
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_6",
+    "slices": [
+      {
+        "partition_key": "P6",
+        "legacy_rows": 600,
+        "gold_rows": 600,
+        "legacy_sum": 3000,
+        "gold_sum": 3000
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_7",
+    "slices": [
+      {
+        "partition_key": "P7",
+        "legacy_rows": 700,
+        "gold_rows": 700,
+        "legacy_sum": 3500,
+        "gold_sum": 3500
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_8",
+    "slices": [
+      {
+        "partition_key": "P8",
+        "legacy_rows": 800,
+        "gold_rows": 800,
+        "legacy_sum": 4000,
+        "gold_sum": 4000
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_9",
+    "slices": [
+      {
+        "partition_key": "P9",
+        "legacy_rows": 900,
+        "gold_rows": 900,
+        "legacy_sum": 4500,
+        "gold_sum": 4500
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_10",
+    "slices": [
+      {
+        "partition_key": "P10",
+        "legacy_rows": 1000,
+        "gold_rows": 1000,
+        "legacy_sum": 5000,
+        "gold_sum": 5000
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "ok_11",
+    "slices": [
+      {
+        "partition_key": "P11",
+        "legacy_rows": 1100,
+        "gold_rows": 1100,
+        "legacy_sum": 5500,
+        "gold_sum": 5500
+      }
+    ],
+    "expected": "PARITY_OK"
+  },
+  {
+    "name": "rc_12",
+    "slices": [
+      {
+        "partition_key": "P12",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_13",
+    "slices": [
+      {
+        "partition_key": "P13",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_14",
+    "slices": [
+      {
+        "partition_key": "P14",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_15",
+    "slices": [
+      {
+        "partition_key": "P15",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_16",
+    "slices": [
+      {
+        "partition_key": "P16",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_17",
+    "slices": [
+      {
+        "partition_key": "P17",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_18",
+    "slices": [
+      {
+        "partition_key": "P18",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_19",
+    "slices": [
+      {
+        "partition_key": "P19",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_20",
+    "slices": [
+      {
+        "partition_key": "P20",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "rc_21",
+    "slices": [
+      {
+        "partition_key": "P21",
+        "legacy_rows": 100,
+        "gold_rows": 95,
+        "legacy_sum": 500,
+        "gold_sum": 500
+      }
+    ],
+    "expected": "ROW_COUNT_DRIFT"
+  },
+  {
+    "name": "sum_22",
+    "slices": [
+      {
+        "partition_key": "P22",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 532
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_23",
+    "slices": [
+      {
+        "partition_key": "P23",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 533
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_24",
+    "slices": [
+      {
+        "partition_key": "P24",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 534
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_25",
+    "slices": [
+      {
+        "partition_key": "P25",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 535
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_26",
+    "slices": [
+      {
+        "partition_key": "P26",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 536
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_27",
+    "slices": [
+      {
+        "partition_key": "P27",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 537
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_28",
+    "slices": [
+      {
+        "partition_key": "P28",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 538
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_29",
+    "slices": [
+      {
+        "partition_key": "P29",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 539
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_30",
+    "slices": [
+      {
+        "partition_key": "P30",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 540
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_31",
+    "slices": [
+      {
+        "partition_key": "P31",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 541
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  },
+  {
+    "name": "sum_32",
+    "slices": [
+      {
+        "partition_key": "P32",
+        "legacy_rows": 100,
+        "gold_rows": 100,
+        "legacy_sum": 500,
+        "gold_sum": 542
+      }
+    ],
+    "expected": "SUM_DRIFT"
+  }
+]
